@@ -1,5 +1,5 @@
 # Regenerates js/projects-data.js by scanning project folders next to index.html.
-# Run from this folder (the site root): powershell -ExecutionPolicy Bypass -File .\scripts\generate-projects.ps1
+# Run from project root (next to index.html): powershell -ExecutionPolicy Bypass -File .\scripts\generate-projects.ps1
 # Excludes: css, js, scripts, assets (add more if needed)
 
 $ErrorActionPreference = "Stop"
