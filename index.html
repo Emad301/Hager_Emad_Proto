@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Hager Emad — Graphic Designer. Portfolio of brand, print, and digital design."
+    />
+    <title>Hager Emad — Graphic Designer</title>
+    <!-- Fonts: swap Poppins + Inter from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- EDIT copy in js/content.js | Regenerate projects: scripts/generate-projects.ps1 -->
+    <a class="skip-link" href="#main" style="position:absolute;left:-9999px">Skip to content</a>
+
+    <header class="site-header" role="banner">
+      <div class="container">
+        <a href="#hero" class="logo" aria-label="Home"
+          ><span data-bind="name">Hager Emad</span></a
+        >
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Open menu"
+        >
+          ☰
+        </button>
+        <nav aria-label="Primary">
+          <ul class="nav-menu" id="primary-nav">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#cv">Résumé</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!-- HERO: image path is set in js/content.js (profileImage) -->
+      <section id="hero" class="hero" aria-labelledby="hero-title">
+        <div class="hero__glow" aria-hidden="true"></div>
+        <div class="container hero__inner">
+          <div class="hero__content reveal">
+            <span class="hero__eyebrow">Portfolio</span>
+            <h1 id="hero-title" data-bind="name">Hager Emad</h1>
+            <p class="hero__role" data-bind="role">Graphic Designer</p>
+            <p class="hero__tagline" data-bind="heroTagline"></p>
+            <p class="hero__intro" data-bind="heroIntro"></p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#projects">View Work</a>
+              <a class="btn btn--secondary" href="#contact">Contact</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section--alt" aria-labelledby="about-title">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="section__eyebrow">About</p>
+            <h2 class="section__title" id="about-title">About me</h2>
+            <p class="section__lead">A concise overview of how I work and what I care about.</p>
+          </header>
+          <div class="about__layout">
+            <div class="about__visual reveal" hidden>
+              <div class="about__logo-frame">
+                <img data-bind="aboutLogo" src="" alt="" width="480" height="480" />
+              </div>
+            </div>
+            <p class="about__text reveal" data-bind="about"></p>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="section__eyebrow">Expertise</p>
+            <h2 class="section__title" id="skills-title">Skills</h2>
+            <p class="section__lead">Tools and disciplines I use to deliver polished, on-brand work.</p>
+          </header>
+          <div class="skills-grid" data-bind="skills"></div>
+        </div>
+      </section>
+
+      <section id="projects" class="section section--alt" aria-labelledby="projects-title">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="section__eyebrow">Work</p>
+            <h2 class="section__title" id="projects-title">Selected projects</h2>
+            <p class="section__lead">
+              Click any project to open a gallery with every image from that folder. Regenerate the list with
+              <code>scripts/generate-projects.ps1</code> after adding files.
+            </p>
+          </header>
+          <div class="projects-grid" data-bind="projects"></div>
+        </div>
+      </section>
+
+      <section id="certificates" class="section" aria-labelledby="certificates-title">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="section__eyebrow">Credentials</p>
+            <h2 class="section__title" id="certificates-title">Certificates</h2>
+            <p class="section__lead">
+              PDF credentials — add or edit entries in <code>js/content.js</code> (<code>certificates</code> array).
+            </p>
+          </header>
+          <div class="certificates-grid" data-bind="certificates"></div>
+        </div>
+      </section>
+
+      <section id="cv" class="section section--alt" aria-labelledby="cv-title">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="section__eyebrow">Résumé</p>
+            <h2 class="section__title" id="cv-title">CV</h2>
+            <p class="section__lead">Download my résumé as a PDF (replace the file in the folder when you update it).</p>
+          </header>
+          <div class="cv-panel reveal">
+            <p>
+              A PDF overview of experience, education, and tools. Replace <strong>Hager-Emad-CV.pdf</strong> in the
+              project folder when you update your CV.
+            </p>
+            <div class="cv-panel__actions">
+              <a class="btn btn--primary" data-bind="cvDownload" href="#">Download CV</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section" aria-labelledby="contact-title">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="section__eyebrow">Hello</p>
+            <h2 class="section__title" id="contact-title">Contact</h2>
+            <p class="section__lead">Reach out by phone or email.</p>
+          </header>
+          <div class="contact-links contact-links--solo reveal">
+            <a class="contact-link" id="contact-phone-link" href="tel:">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M4 5.5c0-.8.7-1.5 1.5-1.5h2.2c.7 0 1.3.5 1.4 1.2l.5 2.2c.1.6-.2 1.2-.8 1.5l-1.3.6a12 12 0 006.1 6.1l.6-1.3c.3-.6.9-.9 1.5-.8l2.2.5c.7.1 1.2.7 1.2 1.4v2.2c0 .8-.7 1.5-1.5 1.5h-.2C9.8 21 3 14.2 3 5.7v-.2z"
+                  stroke="currentColor"
+                  stroke-width="1.4"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span data-bind="phone">01210576675</span>
+            </a>
+            <a class="contact-link" id="contact-email-link" href="mailto:Hagaremad2895@gmail.com">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path
+                  d="M4 6h16v12H4V6zm2 0 6 5 6-5"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+              <span data-bind="email">Hagaremad2895@gmail.com</span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Project gallery (filled by js/main.js) -->
+    <div
+      id="project-modal"
+      class="project-modal"
+      hidden
+      aria-hidden="true"
+    >
+      <div class="project-modal__backdrop" data-modal-backdrop tabindex="-1"></div>
+      <div
+        class="project-modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="project-modal-title"
+      >
+        <button type="button" class="project-modal__close" id="project-modal-close" aria-label="Close gallery">
+          ×
+        </button>
+        <div class="project-modal__inner">
+          <h2 id="project-modal-title" class="project-modal__title"></h2>
+          <p id="project-modal-desc" class="project-modal__desc"></p>
+          <p id="project-modal-hint" class="project-modal__hint">
+            Click any thumbnail for a full-screen view. Use arrow keys or the on-screen buttons to move between images.
+          </p>
+          <div id="project-modal-grid" class="project-modal__grid"></div>
+          <div id="project-modal-pdfs" class="project-modal__pdfs" hidden></div>
+        </div>
+      </div>
+    </div>
+
+    <div id="lightbox" class="lightbox" hidden aria-hidden="true">
+      <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Close">×</button>
+      <button type="button" class="lightbox__nav lightbox__prev" id="lightbox-prev" aria-label="Previous image">
+        ‹
+      </button>
+      <button type="button" class="lightbox__nav lightbox__next" id="lightbox-next" aria-label="Next image">
+        ›
+      </button>
+      <div class="lightbox__stage">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <p class="lightbox__counter" id="lightbox-counter"></p>
+    </div>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          © <span id="y"></span> <strong data-bind="name">Hager Emad</strong> — Graphic Designer. All rights
+          reserved.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+    <script src="js/content.js"></script>
+    <script src="js/projects-data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
