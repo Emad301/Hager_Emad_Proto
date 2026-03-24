@@ -1,3 +1,6 @@
+# Old nested folder (duplicate PDFs) — remove if still on disk
+site/
+
 .vercel/
 node_modules/
 .env
